@@ -1,0 +1,2 @@
+# Add 301 redirect rules here when migrating legacy client sites
+# /old-path /new-path 301
